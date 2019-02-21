@@ -154,3 +154,16 @@
 
 * `albums_id` references `albums`
 * `artists_id` references `artists`
+-------------------------------------------------------------------
+
+
+## `albums_songs`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `albums_id`     | references    | not null, foreign key |
+| `songs_id`  | references | not null, foreign key |
+
+* `albums_id` references `albums`
+* `songs_id` references `songs`
