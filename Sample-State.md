@@ -92,6 +92,9 @@
   session: { current_user_id: 1 }
 } ```
 
+-----------------------------------------------------------------------------
+Ask about joins tables
+-----------------------
 need Artists/ Albums
 Tupac(id:7) / Better Dayz(id:4)
 Eminem(id:8) / Curtain Call: The Hits(id: 5)
