@@ -171,7 +171,6 @@ The Better Life became one of the biggest-selling albums of 2000, going platinum
         playlistIds: [10,11]
       }
     }
-
   },
   ui: {
     loading: true/false,
