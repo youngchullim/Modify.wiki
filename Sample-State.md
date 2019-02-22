@@ -179,10 +179,12 @@ The Better Life became one of the biggest-selling albums of 2000, going platinum
   },
   errors: {
     login: ["Incorrect email/password combination"],
-    playlist_name: ["Playlist name cannot be blank"],
+    playlistName: ["Playlist name cannot be blank"],
   },
   session: { current_user_id: 1 }
 } ```
 
 -----------------------------------------------------------------------------
 Ask about joins tables
+--------------------------
+Do I need playlistIds for Artists and Albums???
