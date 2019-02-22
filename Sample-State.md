@@ -5,46 +5,46 @@
       1: {
         id: 1,
         email: "bailey123@gmail.com",
-        songs_id: [1, 3],
-        albums_id: [4, 5],
-        artists_id: [7, 8],
-        playlists_id: [10, 11]
+        songIds: [1, 3],
+        albumIds: [4, 5],
+        artistIds: [7, 8],
+        playlistIds: [10, 11]
       },
       2: {
         id: 2,
         email: "teddy321@gmail.com",
-        songs_id: [1, 2],
-        albums_id: [4, 6],
-        artists_id: [7, 9],
-        playlists_id: [10, 12]
+        songIds: [1, 2],
+        albumIds: [4, 6],
+        artistIds: [7, 9],
+        playlistIds: [10, 12]
       },
       3: {
         id: 3,
         email: "huey21@gmail.com",
-        songs_id: [2, 3],
-        albums_id: [5, 6],
-        artists_id: [8, 9],
-        playlists_id: [11, 12]
+        songIds: [2, 3],
+        albumIds: [5, 6],
+        artistIds: [8, 9],
+        playlistIds: [11, 12]
       }
     },
     playlists: {
       10: {
         id: 10,
         name: "study",
-        songs_id: [1, 2],
-        users_id: [2, 3]
+        songIds: [1, 2],
+        userIds: [2, 3]
       },
       11: {
         id: 11,
         name: "Workout",
         songs_id: [2, 3],
-        users_id: [1, 3]
+        userIds: [1, 3]
       },
       12: {
         id: 12,
         name: "Commute",
-        songs_id: [1, 3],
-        users_id: [1, 2]
+        songIds: [1, 3],
+        userIds: [1, 2]
       }
     },
     songs: {
@@ -53,30 +53,30 @@
         title: "Thugz Mansion",
         year: 2002,
         genre: "Acoustic hip-hop"
-        artists_id [7],
-        album_id: [4],
-        user_id: [1,2],
-        playlist_id: [11,12]
+        artistIds: [7],
+        albumIds: [4],
+        userIds: [1,2],
+        playlistIds: [11,12]
       },
       2: {
         id: 2,
         title: "When I'm Gone",
         year: 2005,
         genre: "Hip-hop"
-        artists_id [8],
-        album_id: [5],
-        user_id: [1,3],
-        playlist_id: [10,12]
+        artistIds: [8],
+        albumIds: [5],
+        userIds: [1,3],
+        playlistIds: [10,12]
       },
       3: {
         id: 3,
         title: "Kryptonite",
         year: 2000,
         genre: "Post-grunge"
-        artists_id [9],
-        album_id: [6],
-        user_id: [2,3],
-        playlist_id: [10,11]
+        artistIds: [9],
+        albumIds: [6],
+        userIds: [2,3],
+        playlistIds: [10,11]
       }
     },
     artists: {
@@ -96,9 +96,10 @@ Later that month, Shakur began serving his sentence. He was in jail when his thi
 At the time of his murder in September 1996, there were indications that Shakur was considering leaving Death Row, and maybe even rap, behind. None of those theories can ever be confirmed, just as the reasons behind his shooting remain mysterious. Shakur was shot on the Las Vegas strip as he was riding in the passenger seat of Knight's car. They had just seen the Mike Tyson-Bruce Seldon fight at the MGM Grand, and as they were leaving the hotel, 2Pac got into a fight with an unnamed young black man. The case was never solved, but it has been suggested that this was the cause of the drive-by shooting, and it has also been suggested that Knight's ties to the mob and to gangs were the reason; another theory is that the Notorious B.I.G. arranged the shooting as retaliation for 2Pac's comments that he slept with Biggie's wife, Faith Evans. Either way, Shakur was shot four times and was admitted to University of Nevada Medical Center. Six days later, he died from his wounds.
 
 Hundreds of mourners appeared at the hospital upon news of his death, and the entire entertainment industry mourned his passing, especially since there were no leads in the case. Many believed his death would end the much-hyped East Coast/West Coast hip-hop rivalry and decrease black-on-black violence. Sadly, six months after his death, the Notorious B.I.G. was murdered under similar circumstances. As Shakur's notoriety only increased in the wake of his death, a series of posthumous releases followed, among them Don Killuminati: The 7 Day Theory (issued under the alias Makaveli in 1996), R U Still Down? (Remember Me) (1997), Still I Rise (1999), Until the End of Time (2001), and Better Dayz (2002). ~ Stephen Thomas Erlewine, Rovi",
-        songs_id: [1],
-        album_id: [4],
-        user_id: [1,2]
+        songIds: [1],
+        albumIds: [4],
+        userIds: [1,2],
+        playlistIds: [11,12]
       },
       8: {
         id: 8,
@@ -122,10 +123,10 @@ During all this, Em did some minor studio work, but soon he dropped off the rada
 The year 2010 also brought Eminem back together with Royce da 5'9" under the Bad Meets Evil moniker. In turn, June 2011's Hell: The Sequel marked the release of their first EP as a duo and -- barring the previous month's release of key EP track "Fastlane" as a single -- was their first batch of new material since a 1999 double A-side. After an intense period of recording, Eminem announced in August 2013 that his next solo album would be a nostalgically themed set of new material entitled The Marshall Mathers LP 2, which landed in early November. The album featured the singles "Berzerk," "Rap God," and "Survival," plus the chart-topping hit "The Monster" with Rihanna. In 2014, new tracks landed on the double-disc set Shady XV, which celebrated the Shady label's 15th birthday. The singles "Phenomenal" and "Kings Never Die" featuring Gwen Stefani arrived a year later, both taken from the Southpaw soundtrack.
 
 Eminem resurfaced in October 2017 with a freestyle anti-Trump rap. The track didn't appear on Revival, the December 2017 album that was filled with cameos, including appearances by Beyoncé ("Walk on Water"), Ed Sheeran ("River"), and P!nk ("Need Me"). His seventh straight chart-topper, it ultimately failed to match the sales heights of past efforts, despite the international success of the "River" single. The next year, without warning, Eminem issued his surprise tenth album, Kamikaze. The set featured appearances by Joyner Lucas, Royce da 5'9", and Jessie Reyez, as well as "Venom," from the film of the same name. ~ Stephen Thomas Erlewine, Rovi",
-        songs_id: [2],
-        album_id: [5],
-        user_id: [1,3],
-        playlist_id: [10,12]
+        songIds: [2],
+        albumIds: [5],
+        userIds: [1,3],
+        playlistIds: [10,12]
       },
       9: {
         id: 9,
@@ -135,11 +136,41 @@ Eminem resurfaced in October 2017 with a freestyle anti-Trump rap. The track did
 The Better Life became one of the biggest-selling albums of 2000, going platinum four times during its first year of release and spawning several singles. The band furthered its success with 2002's Away from the Sun, which debuted at number eight on the Billboard Top 200 and, like its predecessor, climbed to multi-platinum status. 3 Doors Down toured steadily throughout 2003 and 2004 in support of Away from the Sun, and issued the live EP Another 700 Miles in November 2003 as a holdover between studio efforts. The group returned with a heavier album, Seventeen Days, in early 2005. It debuted at number one on the Billboard 200 and went platinum in its first week of release. A self-titled album, which followed in May 2008, repeated its predecessor's success when it too debuted at the top of the Billboard 200.
 
 3 Doors Down toured throughout 2009, released a digital-only acoustic holiday album at the end of the year, and began to work on their next album in 2010. With Howard Benson serving as producer, the guys shuttled themselves between L.A. and Tokyo, recording the album in both cities and eventually emerging with 2011's Time of My Life.",
-        songs_id: [3],
-        album_id: [6],
-        user_id: [2,3],
-        playlist_id: [10,11]
+        songIds: [3],
+        albumIds: [6],
+        userIds: [2,3],
+        playlistIds: [10,11]
       }
+    },
+    albums: {
+      4: {
+        id: 4,
+        title: "Better Dayz",
+        year: 2002,
+        artistIds: [7],
+        songIds: [1]
+        userIds: [1,2],
+        playlistIds: [11,12]
+      },
+      5: {
+        id: 5,
+        title: "Curtain Call: The Hits",
+        year: 2005,
+        artistIds: [8],
+        songIds: [2],
+        userIds: [1,3],
+        playlistIds: [10,12]
+      },
+      6: {
+        id: 6,
+        title: "The Better Life",
+        year: 2000,
+        artistIds: [9],
+        songIds: [3],
+        userIds: [2,3],
+        playlistIds: [10,11]
+      }
+    }
 
   },
   ui: {
@@ -155,8 +186,3 @@ The Better Life became one of the biggest-selling albums of 2000, going platinum
 
 -----------------------------------------------------------------------------
 Ask about joins tables
------------------------
-need Artists/ Albums
-Tupac(id:7) / Better Dayz(id:4)
-Eminem(id:8) / Curtain Call: The Hits(id: 5)
-3 Doors Down(id:9) / The Better Life(id:6)
