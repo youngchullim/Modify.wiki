@@ -18,7 +18,7 @@
 * `DELETE /api/session` - destroy a session (log out)
 
 ---------------------------------------------------------
-### `playlist_users`
+### `playlist_users` ???
 * `GET /api/playlist_users` - show all users from on playlist / show all playlists from one user
 * `POST /api/playlist_users` - add a playlist to user's library / add a user to playlist's follows
 * `GET /api/playlist_users/:playlist_users_id` - show one user from one playlist / show one playlist from one user
@@ -33,7 +33,7 @@
 * `DELETE /api/playlist/:playlist_id` - destroy a playlist
 
 ---------------------------------------------------------
-### `playlist_songs`
+### `playlist_songs` ??? 
 * `GET /api/playlist_songs` - show all songs for one playlist / (show all playlists for one song)
 * `POST /api/playlist_songs` - add a song to a playlist 
 * `GET /api/playlist_songs/:playlist_songs_id`- show one song from one playlist / show one playlist from one song
