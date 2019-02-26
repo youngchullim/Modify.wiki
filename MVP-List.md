@@ -4,7 +4,7 @@
  * [ ] Add a name for the app
 
 * 11 days from feb/26 - march/8
-
+------------------------------------------
 * user - sign up / log in / log out - 2 days 
 * host on heroku - ??? 1 day?
 
