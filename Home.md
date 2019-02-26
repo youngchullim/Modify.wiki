@@ -7,3 +7,5 @@ Welcome to the Spotify_Clone wiki!
 [Frontend Routes](https://github.com/youngchullim/Spotify_Clone/wiki/Frontend-Routes)
 
 [Backend Routes](https://github.com/youngchullim/Spotify_Clone/wiki/Backend-Routes)
+
+[MVP List](https://github.com/youngchullim/Spotify_Clone/wiki/MVP-List)
