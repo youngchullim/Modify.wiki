@@ -1,7 +1,7 @@
 # MVP List
-" " is a Spotify Clone where users are able to listen to music.
+Modify is a Spotify Clone where users are able to listen to music.
  * [ ] Make a better description
- * [ ] Add a name for the app
+
 
 * 11 days from feb/26 - march/8
 ------------------------------------------
