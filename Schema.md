@@ -24,6 +24,9 @@
 
 * `playlists_id` references `playlists`
 * `users_id` references `users`
+
+* index on `playlists_id`
+* index on `users_id`
 -------------------------------------------------------------------
 
 
@@ -49,6 +52,9 @@
 
 * `playlists_id` references `playlists`
 * `songs_id` references `songs`
+
+* index on `playlists_id`
+* index on `songs_id`
 -------------------------------------------------------------------
 
 
@@ -77,6 +83,9 @@
 
 * `songs_id` references `songs`
 * `users_id` references `users`
+
+* index on `songs_id`
+* index on `users_id`
 -------------------------------------------------------------------
 
 
@@ -90,6 +99,9 @@
 
 * `artists_id` references `artists`
 * `users_id` references `users`
+
+* index on `artists_id`
+* index on `users_id`
 -------------------------------------------------------------------
 
 
@@ -115,6 +127,9 @@
 
 * `artists_id` references `artists`
 * `songs_id` references `songs`
+
+* index on `artists_id`
+* index on `songs_id`
 -------------------------------------------------------------------
 
 
@@ -128,6 +143,9 @@
 
 * `albums_id` references `albums`
 * `users_id` references `users`
+
+* index on `albums_id`
+* index on `users_id`
 -------------------------------------------------------------------
 
 
@@ -154,6 +172,9 @@
 
 * `albums_id` references `albums`
 * `artists_id` references `artists`
+
+* index on `albums_id`
+* index on `artists_id`
 -------------------------------------------------------------------
 
 
@@ -167,3 +188,6 @@
 
 * `albums_id` references `albums`
 * `songs_id` references `songs`
+
+* index on `albums_id`
+* index on `songs_id`
