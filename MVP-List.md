@@ -3,7 +3,7 @@
  * [ ] Make a better description
  * [ ] Add a name for the app
 
-11 days from feb/26 - march/8
+* 11 days from feb/26 - march/8
 
 * user - sign up / log in / log out - 2 days 
 * host on heroku - ??? 1 day?
@@ -14,6 +14,6 @@
 * Following Playlist / Following User - 2 days
 
 * read me - 0.5 day
-
-BONUS: Radio (shuffle play)
-BONUS: Explore Page
+----------------------------------
+* BONUS: Radio (shuffle play)
+* BONUS: Explore Page
