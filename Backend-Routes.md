@@ -20,16 +20,7 @@
 * `GET /api/songs/:songs_id` - show current song
 
 ---------------------------------------------------------
-### `albums` @@@ - X
-* `GET /api/albums` - index all albums
-* `GET /api/albums/:albums_id` - show current album
 
----------------------------------------------------------
-### `artists` @@@ - X
-* `GET /api/artists` - index all artists
-* `GET /api/artists/:artists_id` - show current artist
-
----------------------------------------------------------
 ### `playlists` 
 * `GET /api/playlists` - index all playlists
 * `POST /api/playlists` - create a new playlist
@@ -54,28 +45,3 @@
 * `DELETE /api/playlist_songs/:playlist_songs_id` - remove a song from a playlist'
 
 ---------------------------------------------------------
-
-### `songs_users` @@@ - X
-* `GET /api/songs_users` - index all songs that belongs to current user (Library/songs)
-* `POST /api/songs_users` - add a song to user's library
-* `GET /api/songs_users/:songs_users_id` - show one song in user's library
-* `DELETE /api/songs_users/:songs_users_id` - remove a song for user's library
-
----------------------------------------------------------
-### `artists_users` @@@ - X
-* `GET /api/artists_users` - index all artists that belongs to current user (Library/artists)
-* `POST /api/artists_users` - add an artist to user's library
-* `GET /api/artists_users/:artists_users_id` - show one artist in user's library
-* `DELETE /api/artists_users/:artists_users_id` - remove an artist in user's library
-
----------------------------------------------------------
-
-### `albums_users` @@@ - X ??? 
-* `GET /api/albums_users` - index all albums that belongs to current user (Library/albums)
-* `POST /api/albums_users` - add an album to user's library
-* `GET /api/albums_users/:albums_users_id` - show one album in user's library
-* `DELETE /api/albums_users/:albums_users_id` - remove an album in user's library
-
----------------------------------------------------------
-
-
