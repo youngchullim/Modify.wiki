@@ -11,7 +11,7 @@ Modify is a Spotify Clone where users are able to listen to music.
 ### 2. Heroku (2/27) 0.5D
   * Host on Heroku
 
-### 3. Song/Playlist (2/28 - 3/2) 3D
+### 3. Song/Playlist CRUD (2/28 - 3/2) 3D
   * Logged in Users can look at all the existing songs
   * Users can save songs to their Library
   * Users can see all other Playlists
