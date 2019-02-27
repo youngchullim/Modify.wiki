@@ -5,6 +5,10 @@ Modify is a Spotify Clone where users are able to listen to music.
 
 * 11 days from feb/26 - march/8
 ------------------------------------------
+1. User auth (2/26 - 2/27)
+  * Log In
+  * Log Out
+
 * user - sign up / log in / log out - 2 days 
 * host on heroku - ??? 1 day?
 
