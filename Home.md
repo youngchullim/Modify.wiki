@@ -1,4 +1,5 @@
-Welcome to the Spotify_Clone wiki!
+# Welcome to Modify. 
+### Where you can listen to all your favorite music!
 
 [Modify](https://spotify-modify.herokuapp.com/#/)
 
